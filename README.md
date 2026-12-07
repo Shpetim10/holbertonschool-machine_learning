@@ -28,7 +28,8 @@ file with a function (or a short script) that solves one problem, plus a
 │
 └── machine_learning/          Training and evaluating models
     ├── linear_models/         Regression, SHAP, logistic regression and SVM
-    └── tree_models/           Decision Trees, random forests and boosting
+    ├── tree_models/           Decision Trees, random forests and boosting
+    └── unsupervised_learning/ Standardization, PCA and clustering
 ```
 
 | Folder | What you learn | Main tools |
@@ -42,6 +43,7 @@ file with a function (or a short script) that solves one problem, plus a
 | [`data_analysis/data_preparation_visualization/`](data_analysis/data_preparation_visualization/) | How to prepare the Telco churn dataset for modeling: clean it, plot it, test features against churn (chi-square, Welch t-test), engineer and encode features, scale and split | pandas, SciPy, Matplotlib, seaborn, scikit-learn |
 | [`machine_learning/linear_models/`](machine_learning/linear_models/) | How linear models work: linear, Ridge and Lasso regression, evaluation metrics, SHAP explanations, logistic regression and SVM | NumPy, scikit-learn, SHAP, Matplotlib |
 | [`machine_learning/tree_models/`](machine_learning/tree_models/) | How tree-based classifiers work: build, train, read, evaluate and prune a Decision Tree, then use random forests, feature importances and boosting | scikit-learn, XGBoost, LightGBM, Matplotlib |
+| [`machine_learning/unsupervised_learning/`](machine_learning/unsupervised_learning/) | How to find structure in unlabeled data: standardize features, reduce dimensions with PCA, and cluster with K-Means and agglomerative clustering | scikit-learn, NumPy |
 
 Each folder has its own `README.md` with a file-by-file guide.
 
