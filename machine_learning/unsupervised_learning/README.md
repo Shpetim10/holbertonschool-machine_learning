@@ -5,6 +5,10 @@ data that has no labels. The project covers standardization, dimensionality
 reduction with PCA, and clustering with K-Means and agglomerative
 (hierarchical) clustering.
 
+The [clustering](clustering/README.md) folder is a separate project that
+builds K-means and Gaussian Mixture Models from scratch with NumPy, then
+uses `scikit-learn` and `scipy` for the same jobs.
+
 ## Quick start
 
 ```bash
