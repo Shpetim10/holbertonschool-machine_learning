@@ -17,7 +17,7 @@ def optimal_k(X, max_clusters, random_state):
       is why k starts at 2.
 
     Args:
-        X (numpy.ndarray of shape (n_samples, n_features)): the data,
+        X (array of shape (n_samples, n_features)): the data,
             ideally standardized.
         max_clusters (int): the largest k to evaluate (>= 2). It must be
             smaller than n_samples for the silhouette score.
