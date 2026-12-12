@@ -11,7 +11,7 @@ the same jobs with `scikit-learn` and `scipy`, and add agglomerative
 
 ```bash
 pip install numpy scipy scikit-learn matplotlib
-cd machine_learning/unsupervised_learning/clustering
+cd unsupervised_learning/clustering
 ```
 
 Each task is a file `N-name.py` with one function. The file names start with

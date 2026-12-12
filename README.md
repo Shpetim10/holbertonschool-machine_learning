@@ -26,10 +26,13 @@ file with a function (or a short script) that solves one problem, plus a
 │   ├── web_scraping/          Scraping pages with requests, BeautifulSoup, Selenium
 │   └── data_preparation_visualization/  Cleaning, plotting, testing and encoding churn data
 │
-└── machine_learning/          Training and evaluating models
-    ├── linear_models/         Regression, SHAP, logistic regression and SVM
-    ├── tree_models/           Decision Trees, random forests and boosting
-    └── unsupervised_learning/ Standardization, PCA and clustering
+├── machine_learning/          Training and evaluating models
+│   ├── linear_models/         Regression, SHAP, logistic regression and SVM
+│   ├── tree_models/           Decision Trees, random forests and boosting
+│   └── unsupervised_learning/ Standardization, PCA and clustering
+│
+└── unsupervised_learning/     Finding structure in unlabeled data
+    └── clustering/            K-means, Gaussian Mixture Models, EM and BIC
 ```
 
 | Folder | What you learn | Main tools |
@@ -44,6 +47,7 @@ file with a function (or a short script) that solves one problem, plus a
 | [`machine_learning/linear_models/`](machine_learning/linear_models/) | How linear models work: linear, Ridge and Lasso regression, evaluation metrics, SHAP explanations, logistic regression and SVM | NumPy, scikit-learn, SHAP, Matplotlib |
 | [`machine_learning/tree_models/`](machine_learning/tree_models/) | How tree-based classifiers work: build, train, read, evaluate and prune a Decision Tree, then use random forests, feature importances and boosting | scikit-learn, XGBoost, LightGBM, Matplotlib |
 | [`machine_learning/unsupervised_learning/`](machine_learning/unsupervised_learning/) | How to find structure in unlabeled data: standardize features, reduce dimensions with PCA, and cluster with K-Means and agglomerative clustering | scikit-learn, NumPy |
+| [`unsupervised_learning/clustering/`](unsupervised_learning/clustering/) | How clustering works inside: K-means and the elbow method, Gaussian Mixture Models fitted with the EM algorithm, and choosing the number of clusters with the BIC, all from scratch, then the same with libraries plus agglomerative clustering | NumPy, scikit-learn, SciPy, Matplotlib |
 
 Each folder has its own `README.md` with a file-by-file guide.
 
@@ -84,7 +88,7 @@ cd holbertonschool-projects-intranet
 
 # Install the libraries used across the projects
 pip install numpy matplotlib pandas requests beautifulsoup4 selenium \
-    scikit-learn xgboost lightgbm
+    scikit-learn scipy xgboost lightgbm
 
 # Run an exercise through its main file
 cd math/linear_algebra
