@@ -5,10 +5,10 @@ K_Means = __import__('2-k_means').K_Means
 
 
 def optimal_k(X, max_clusters, random_state):
-    """Fit K-Means for every k from 2 to max_clusters and score each fit.
+    """Fit K-Means for every k between 2 and max_clusters and score each fit.
 
     Two measures help pick the number of clusters:
-    - the inertia is the sum of squared distances from each sample to its
+    - the inertia is the sum of squared distances between each sample and its
       centroid. It always decreases as k grows, so look for the "elbow"
       where adding a cluster stops helping much.
     - the silhouette score, between -1 and 1, compares how close each
